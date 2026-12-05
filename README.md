@@ -12,7 +12,7 @@
 
 ![React](https://img.shields.io/badge/React-66B2B2?style=for-the-badge&logo=react&logoColor=black)  ![Svelte](https://img.shields.io/badge/Svelte-FF5F43?style=for-the-badge&logo=svelte&logoColor=white)  ![Vue.js](https://img.shields.io/badge/Vue.js-80C18F?style=for-the-badge&logo=vue.js&logoColor=white)  ![Node.js/REST](https://img.shields.io/badge/Node.js-4C8C48?style=for-the-badge&logo=node.js&logoColor=white)   ![Express](https://img.shields.io/badge/Express-6B7A6D?style=for-the-badge&logo=express&logoColor=white)
 
-![pandas](https://img.shields.io/badge/pandas-3A5D61?style=for-the-badge&logo=pandas&logoColor=white)  ![matplotlib](https://img.shields.io/badge/matplotlib-4C6D6F?style=for-the-badge&logo=matplotlib&logoColor=white)  ![seaborn](https://img.shields.io/badge/seaborn-3E92C1?style=for-the-badge&logo=seaborn&logoColor=white)  
+![pandas](https://img.shields.io/badge/pandas-3A5D61?style=for-the-badge&logo=pandas&logoColor=white)  ![matplotlib](https://img.shields.io/badge/matplotlib-4C6D6F?style=for-the-badge&logo=matplotlib&logoColor=white)  ![seaborn](https://img.shields.io/badge/seaborn-3E92C1?style=for-the-badge&logo=seaborn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-D9776C?style=for-the-badge&logo=streamlit&logoColor=white)  
 
 ![Figma](https://img.shields.io/badge/Figma-FF6B6B?style=for-the-badge&logo=figma&logoColor=white)  ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-FF3B9E?style=for-the-badge&logo=adobe-xd&logoColor=white)
 
